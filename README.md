@@ -1,6 +1,4 @@
-## Hi there 👋
-
-<img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> 
+## Hi there 👋 
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:22c55e&height=180&section=header&text=Ernest%20Irabor&fontSize=42&fontColor=C9D1D9&desc=Software%20Engineer,%20Backend%20or%20Fullstack&descSize=18&descAlignY=30)
 
@@ -21,5 +19,24 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 </div>
+
+I'm **Ernest Irabor**, a Senior Full-Stack & Backend Software Engineer based in Lagos, Nigeria with **8+ years of experience** building and deploying web, mobile, and financial systems.
+
+* 🚀 **Core Focus:** High-reliability backend APIs, idempotent payment & reward ledgers, developer CLI tooling, and cross-platform mobile/web apps.
+* 🛠️ **Primary Stack:** TypeScript, Go (Golang), Node.js, Bun, React, React Native (Expo), PostgreSQL, SQLite, Docker, Linux VPS, and GitHub Actions CI/CD.
+* 💼 **Status:** Open to **Senior Full-Stack, Backend (Go/TypeScript), or Founding Engineer** roles (Remote & Lagos).
+* 🌐 **Portfolio & Contact:** [Portfolio](https://irabeny89.github.io/portfolio) • [LinkedIn](https://linkedin.com/in/ernest-irabor-085486183) • `irabeny89@gmail.com`
+
+---
+
+### 🔨 Featured Open-Source Tools
+
+* **[gosqlitex](https://github.com/irabeny89/gosqlitex)** — Concurrency-safe SQLite wrapper for Go using Write-Ahead Logging (WAL) mode.
+* **[paystack_sdk](https://github.com/irabeny89/paystack_sdk)** — Cross-runtime, type-safe Paystack payment SDK for Node.js, Bun, and Deno.
+* **[bun-mig8-cli](https://github.com/irabeny89/bun-mig-cli)** — Fast SQL schema migration CLI built with Bun.
+* **[gonet](https://github.com/irabeny89/gonet)** — Lightweight Go authentication, hashing, encryption, and HTTP middleware library.
+* **[js-html-view](https://github.com/irabeny89/js-html-view)** — Static HTML generator and local dev server powered by Bun.
+
+---
 
 ![footer](https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:1d4ed8,100:22c55e&height=80&section=footer)
